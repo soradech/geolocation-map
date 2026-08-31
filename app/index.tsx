@@ -1,5 +1,5 @@
 import { Text, View } from "react-native";
-import { useLocation } from "./utils/useLocation";
+import useLocation from "./utils/useLocation";
 
 export default function Index() {
   const { location, address, errorMsg } = useLocation();

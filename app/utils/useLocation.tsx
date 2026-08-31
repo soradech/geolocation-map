@@ -2,9 +2,9 @@ import * as Location from 'expo-location';
 import { useEffect, useState } from 'react';
 import { Alert } from 'react-native';
 
-export const useLocation = () => {
+export default function useLocation() {
   const [location, setLocation] = useState<Location.LocationObject | null>(null);
-  const [address, setAddress] = useState<Location.LocationGeocodedAddress[] | null>(null);
+  const [address, setAddress] = useState<Location.LocationGeocodedAddress[] | null>([]);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   const getLocation = async () => {
@@ -42,3 +42,4 @@ export const useLocation = () => {
 
   return { location, address, errorMsg }
 };
+
